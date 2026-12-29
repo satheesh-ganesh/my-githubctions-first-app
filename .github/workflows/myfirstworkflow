@@ -1,0 +1,8 @@
+name: myworkflow
+on: push
+jobs:
+  Build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: build
+        run: echo "Running Build"
