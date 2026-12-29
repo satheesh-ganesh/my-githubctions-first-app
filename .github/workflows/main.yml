@@ -7,4 +7,4 @@ jobs:
       - name: Build
         run: echo "building the project"
       - name: test
-        run: echo "testing
+        run: echo "testing"
